@@ -1,0 +1,926 @@
+[
+    {
+        "image": "https://cdn.brandfetch.io/slack.com/logo.png",
+        "title": "Slack - Team Communication Tool",
+        "companyName": "Slack Technologies",
+        "id": 1,
+        "description": "Slack brings teams together through organized channels, quick messaging, and integrations with your favorite tools. It transforms the way organizations communicate by replacing messy email threads with structured, searchable conversations. Designed for speed, collaboration, and productivity, Slack is where teamwork happens effortlessly.",
+        "size": 85,
+        "reviews": 12400,
+        "ratingAvg": 4.6,
+        "downloads": 5400000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 300
+            },
+            {
+                "name": "2 star",
+                "count": 800
+            },
+            {
+                "name": "3 star",
+                "count": 1800
+            },
+            {
+                "name": "4 star",
+                "count": 3200
+            },
+            {
+                "name": "5 star",
+                "count": 8300
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/zoom.us/logo.png",
+        "title": "Zoom - Video Conferencing",
+        "companyName": "Zoom Video Communications",
+        "id": 2,
+        "description": "Zoom connects people and teams with seamless video conferencing and real-time collaboration tools. Whether hosting meetings, webinars, or global events, Zoom delivers HD video, crystal-clear audio, and reliable performance. Its simplicity and scalability make it the preferred choice for businesses and educators worldwide.",
+        "size": 110,
+        "reviews": 9800,
+        "ratingAvg": 4.5,
+        "downloads": 8200000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 400
+            },
+            {
+                "name": "2 star",
+                "count": 700
+            },
+            {
+                "name": "3 star",
+                "count": 1600
+            },
+            {
+                "name": "4 star",
+                "count": 3000
+            },
+            {
+                "name": "5 star",
+                "count": 7100
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/figma.com/logo.png",
+        "title": "Figma - Design Collaboration",
+        "companyName": "Figma Inc.",
+        "id": 3,
+        "description": "Figma empowers designers and developers to create, collaborate, and prototype in one unified platform. With real-time collaboration and cloud storage, teams can work together from anywhere. Figma redefines digital design workflows by making every creative process faster, smoother, and more connected.",
+        "size": 95,
+        "reviews": 8600,
+        "ratingAvg": 4.8,
+        "downloads": 3400000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 120
+            },
+            {
+                "name": "2 star",
+                "count": 300
+            },
+            {
+                "name": "3 star",
+                "count": 600
+            },
+            {
+                "name": "4 star",
+                "count": 1800
+            },
+            {
+                "name": "5 star",
+                "count": 5780
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/github.com/logo.png",
+        "title": "GitHub Desktop",
+        "companyName": "GitHub Inc.",
+        "id": 4,
+        "description": "GitHub Desktop makes version control simple and visual. Easily manage repositories, track changes, and collaborate on projects without using the command line. It's the perfect bridge for developers who want the full power of Git with an intuitive, easy-to-use interface.",
+        "size": 72,
+        "reviews": 4200,
+        "ratingAvg": 4.7,
+        "downloads": 2800000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 90
+            },
+            {
+                "name": "2 star",
+                "count": 200
+            },
+            {
+                "name": "3 star",
+                "count": 450
+            },
+            {
+                "name": "4 star",
+                "count": 900
+            },
+            {
+                "name": "5 star",
+                "count": 2560
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/notion.so/logo.png",
+        "title": "Notion - All-in-One Workspace",
+        "companyName": "Notion Labs Inc.",
+        "id": 5,
+        "description": "Notion combines notes, tasks, wikis, and databases into one connected workspace. It helps teams stay organized, manage projects, and share knowledge seamlessly. With its powerful templates and flexible blocks, Notion adapts to your workflow—whether you’re managing a startup or a global company.",
+        "size": 120,
+        "reviews": 11200,
+        "ratingAvg": 4.9,
+        "downloads": 9100000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 150
+            },
+            {
+                "name": "2 star",
+                "count": 250
+            },
+            {
+                "name": "3 star",
+                "count": 900
+            },
+            {
+                "name": "4 star",
+                "count": 2000
+            },
+            {
+                "name": "5 star",
+                "count": 7900
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/trello.com/logo.png",
+        "title": "Trello - Task Organizer",
+        "companyName": "Atlassian",
+        "id": 6,
+        "description": "Trello turns project management into a visual experience. With boards, lists, and cards, teams can organize tasks, track progress, and celebrate success. Whether planning a sprint or managing personal goals, Trello keeps your work clear, collaborative, and enjoyable.",
+        "size": 80,
+        "reviews": 5400,
+        "ratingAvg": 4.4,
+        "downloads": 4700000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 350
+            },
+            {
+                "name": "2 star",
+                "count": 600
+            },
+            {
+                "name": "3 star",
+                "count": 1100
+            },
+            {
+                "name": "4 star",
+                "count": 1500
+            },
+            {
+                "name": "5 star",
+                "count": 2800
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/asana.com/logo.png",
+        "title": "Asana - Work Manager",
+        "companyName": "Asana Inc.",
+        "id": 7,
+        "description": "Asana keeps teams aligned and projects on track. With powerful automation and intuitive workflows, it makes managing goals, deadlines, and workloads effortless. Asana transforms scattered to-do lists into actionable, organized plans for businesses of every size.",
+        "size": 95,
+        "reviews": 7800,
+        "ratingAvg": 4.3,
+        "downloads": 3900000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 400
+            },
+            {
+                "name": "2 star",
+                "count": 900
+            },
+            {
+                "name": "3 star",
+                "count": 1400
+            },
+            {
+                "name": "4 star",
+                "count": 2200
+            },
+            {
+                "name": "5 star",
+                "count": 2900
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/jira.com/logo.png",
+        "title": "Jira Software",
+        "companyName": "Atlassian",
+        "id": 8,
+        "description": "Jira empowers development teams to plan, track, and release software with agility. From sprint management to bug tracking, Jira adapts to your workflow. It's trusted by global enterprises to streamline collaboration and accelerate innovation.",
+        "size": 130,
+        "reviews": 9600,
+        "ratingAvg": 4.2,
+        "downloads": 6800000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 700
+            },
+            {
+                "name": "2 star",
+                "count": 1200
+            },
+            {
+                "name": "3 star",
+                "count": 1800
+            },
+            {
+                "name": "4 star",
+                "count": 2400
+            },
+            {
+                "name": "5 star",
+                "count": 3500
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/dropbox.com/logo.png",
+        "title": "Dropbox - Cloud Storage",
+        "companyName": "Dropbox Inc.",
+        "id": 9,
+        "description": "Dropbox is the simplest way to store, share, and access your files anywhere. With advanced syncing and built-in collaboration tools, it’s perfect for modern teams. Trusted by millions, Dropbox ensures your data is secure, organized, and always within reach.",
+        "size": 160,
+        "reviews": 7200,
+        "ratingAvg": 4.5,
+        "downloads": 7800000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 400
+            },
+            {
+                "name": "2 star",
+                "count": 700
+            },
+            {
+                "name": "3 star",
+                "count": 1300
+            },
+            {
+                "name": "4 star",
+                "count": 2500
+            },
+            {
+                "name": "5 star",
+                "count": 3300
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/code.visualstudio.com/logo.png",
+        "title": "Visual Studio Code",
+        "companyName": "Microsoft",
+        "id": 10,
+        "description": "Visual Studio Code is a fast, lightweight code editor built for modern developers. It supports thousands of extensions, real-time debugging, and intelligent code completion. Whether coding in JavaScript, Python, or C++, VS Code gives you the tools to ship great software faster.",
+        "size": 115,
+        "reviews": 18200,
+        "ratingAvg": 4.9,
+        "downloads": 11000000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 200
+            },
+            {
+                "name": "2 star",
+                "count": 300
+            },
+            {
+                "name": "3 star",
+                "count": 600
+            },
+            {
+                "name": "4 star",
+                "count": 2400
+            },
+            {
+                "name": "5 star",
+                "count": 14700
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/adobe.com/logo.png",
+        "title": "Adobe XD - UI/UX Design",
+        "companyName": "Adobe Systems",
+        "id": 11,
+        "description": "Adobe XD reimagines digital design with powerful tools for UI/UX professionals. Build wireframes, prototypes, and interactive experiences with intuitive controls and real-time collaboration. Trusted by top creatives, XD makes designing for web and mobile easier and faster.",
+        "size": 340,
+        "reviews": 5900,
+        "ratingAvg": 4.4,
+        "downloads": 5100000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 400
+            },
+            {
+                "name": "2 star",
+                "count": 700
+            },
+            {
+                "name": "3 star",
+                "count": 1300
+            },
+            {
+                "name": "4 star",
+                "count": 1600
+            },
+            {
+                "name": "5 star",
+                "count": 2000
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/airtable.com/logo.png",
+        "title": "Airtable - Smart Database",
+        "companyName": "Airtable Inc.",
+        "id": 12,
+        "description": "Airtable blends the simplicity of a spreadsheet with the power of a database. Manage projects, track inventory, and visualize workflows—all in one flexible platform. Its drag-and-drop interface and real-time collaboration make data management fun and efficient.",
+        "size": 88,
+        "reviews": 5300,
+        "ratingAvg": 4.6,
+        "downloads": 3500000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 200
+            },
+            {
+                "name": "2 star",
+                "count": 400
+            },
+            {
+                "name": "3 star",
+                "count": 700
+            },
+            {
+                "name": "4 star",
+                "count": 1500
+            },
+            {
+                "name": "5 star",
+                "count": 2500
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/adobe.com/logo.png",
+        "title": "Adobe Photoshop - Photo Editing",
+        "companyName": "Adobe Systems",
+        "id": 13,
+        "description": "Adobe Photoshop is the industry-standard tool for photo editing and digital art. With powerful image manipulation, retouching, and compositing features, Photoshop helps photographers, designers, and artists bring their creative visions to life.",
+        "size": 450,
+        "reviews": 15000,
+        "ratingAvg": 4.8,
+        "downloads": 9500000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 250
+            },
+            {
+                "name": "2 star",
+                "count": 400
+            },
+            {
+                "name": "3 star",
+                "count": 1100
+            },
+            {
+                "name": "4 star",
+                "count": 3800
+            },
+            {
+                "name": "5 star",
+                "count": 9000
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/adobe.com/illustrator/logo.png",
+        "title": "Adobe Illustrator - Vector Graphics",
+        "companyName": "Adobe Systems",
+        "id": 14,
+        "description": "Adobe Illustrator is a powerful vector graphics editor used for creating logos, icons, illustrations, and typography. Its precise drawing tools and intuitive interface allow designers to craft scalable artwork for web, print, and mobile projects.",
+        "size": 500,
+        "reviews": 12400,
+        "ratingAvg": 4.7,
+        "downloads": 7200000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 200
+            },
+            {
+                "name": "2 star",
+                "count": 350
+            },
+            {
+                "name": "3 star",
+                "count": 950
+            },
+            {
+                "name": "4 star",
+                "count": 3200
+            },
+            {
+                "name": "5 star",
+                "count": 7700
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/slack.com/logo.png",
+        "title": "Slack - Team Communication Tool",
+        "companyName": "Slack Technologies",
+        "id": 15,
+        "description": "Slack brings teams together through organized channels, messaging, and integrations with your favorite tools. Its searchable conversations and notifications make collaboration faster and more transparent, perfect for remote and hybrid teams.",
+        "size": 85,
+        "reviews": 12400,
+        "ratingAvg": 4.6,
+        "downloads": 5400000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 300
+            },
+            {
+                "name": "2 star",
+                "count": 800
+            },
+            {
+                "name": "3 star",
+                "count": 1800
+            },
+            {
+                "name": "4 star",
+                "count": 3200
+            },
+            {
+                "name": "5 star",
+                "count": 8300
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/zoom.us/logo.png",
+        "title": "Zoom - Video Conferencing",
+        "companyName": "Zoom Video Communications",
+        "id": 16,
+        "description": "Zoom provides high-quality video conferencing, webinars, and chat features for businesses and educators. With simple scheduling, screen sharing, and recording, Zoom makes virtual meetings productive, interactive, and easy to manage.",
+        "size": 110,
+        "reviews": 9800,
+        "ratingAvg": 4.5,
+        "downloads": 8200000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 400
+            },
+            {
+                "name": "2 star",
+                "count": 700
+            },
+            {
+                "name": "3 star",
+                "count": 1600
+            },
+            {
+                "name": "4 star",
+                "count": 3000
+            },
+            {
+                "name": "5 star",
+                "count": 7100
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/figma.com/logo.png",
+        "title": "Figma - Design Collaboration",
+        "companyName": "Figma Inc.",
+        "id": 17,
+        "description": "Figma allows designers and developers to collaborate in real-time on UI and UX projects. Cloud-based and cross-platform, it simplifies prototyping, design handoff, and team communication, making creative workflows faster and more connected.",
+        "size": 95,
+        "reviews": 8600,
+        "ratingAvg": 4.8,
+        "downloads": 3400000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 120
+            },
+            {
+                "name": "2 star",
+                "count": 300
+            },
+            {
+                "name": "3 star",
+                "count": 600
+            },
+            {
+                "name": "4 star",
+                "count": 1800
+            },
+            {
+                "name": "5 star",
+                "count": 5780
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/github.com/logo.png",
+        "title": "GitHub Desktop",
+        "companyName": "GitHub Inc.",
+        "id": 18,
+        "description": "GitHub Desktop provides a visual interface for Git repositories, making version control simple and intuitive. Track changes, manage branches, and collaborate on projects efficiently without touching the command line.",
+        "size": 72,
+        "reviews": 4200,
+        "ratingAvg": 4.7,
+        "downloads": 2800000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 90
+            },
+            {
+                "name": "2 star",
+                "count": 200
+            },
+            {
+                "name": "3 star",
+                "count": 450
+            },
+            {
+                "name": "4 star",
+                "count": 900
+            },
+            {
+                "name": "5 star",
+                "count": 2560
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/notion.so/logo.png",
+        "title": "Notion - All-in-One Workspace",
+        "companyName": "Notion Labs Inc.",
+        "id": 19,
+        "description": "Notion combines notes, tasks, wikis, and databases in a single platform. Teams can organize projects, manage knowledge, and collaborate efficiently with flexible blocks and powerful templates.",
+        "size": 120,
+        "reviews": 11200,
+        "ratingAvg": 4.9,
+        "downloads": 9100000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 150
+            },
+            {
+                "name": "2 star",
+                "count": 250
+            },
+            {
+                "name": "3 star",
+                "count": 900
+            },
+            {
+                "name": "4 star",
+                "count": 2000
+            },
+            {
+                "name": "5 star",
+                "count": 7900
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/trello.com/logo.png",
+        "title": "Trello - Task Organizer",
+        "companyName": "Atlassian",
+        "id": 20,
+        "description": "Trello visualizes tasks using boards, lists, and cards. Teams can track projects, collaborate in real-time, and streamline workflows for maximum productivity.",
+        "size": 80,
+        "reviews": 5400,
+        "ratingAvg": 4.4,
+        "downloads": 4700000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 350
+            },
+            {
+                "name": "2 star",
+                "count": 600
+            },
+            {
+                "name": "3 star",
+                "count": 1100
+            },
+            {
+                "name": "4 star",
+                "count": 1500
+            },
+            {
+                "name": "5 star",
+                "count": 2800
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/asana.com/logo.png",
+        "title": "Asana - Work Manager",
+        "companyName": "Asana Inc.",
+        "id": 21,
+        "description": "Asana helps teams plan, organize, and track work. With project templates, timelines, and automation, Asana ensures tasks are completed efficiently and collaboration stays seamless.",
+        "size": 95,
+        "reviews": 7800,
+        "ratingAvg": 4.3,
+        "downloads": 3900000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 400
+            },
+            {
+                "name": "2 star",
+                "count": 900
+            },
+            {
+                "name": "3 star",
+                "count": 1400
+            },
+            {
+                "name": "4 star",
+                "count": 2200
+            },
+            {
+                "name": "5 star",
+                "count": 2900
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/jira.com/logo.png",
+        "title": "Jira Software",
+        "companyName": "Atlassian",
+        "id": 22,
+        "description": "Jira Software enables teams to plan, track, and release software efficiently. With agile boards, sprints, and reporting, Jira simplifies project management and accelerates development cycles.",
+        "size": 130,
+        "reviews": 9600,
+        "ratingAvg": 4.2,
+        "downloads": 6800000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 700
+            },
+            {
+                "name": "2 star",
+                "count": 1200
+            },
+            {
+                "name": "3 star",
+                "count": 1800
+            },
+            {
+                "name": "4 star",
+                "count": 2400
+            },
+            {
+                "name": "5 star",
+                "count": 3500
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/dropbox.com/logo.png",
+        "title": "Dropbox - Cloud Storage",
+        "companyName": "Dropbox Inc.",
+        "id": 23,
+        "description": "Dropbox allows secure cloud storage, file sharing, and collaboration for teams and individuals. Access files from anywhere and collaborate on documents with ease.",
+        "size": 160,
+        "reviews": 7200,
+        "ratingAvg": 4.5,
+        "downloads": 7800000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 400
+            },
+            {
+                "name": "2 star",
+                "count": 700
+            },
+            {
+                "name": "3 star",
+                "count": 1300
+            },
+            {
+                "name": "4 star",
+                "count": 2500
+            },
+            {
+                "name": "5 star",
+                "count": 3300
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/code.visualstudio.com/logo.png",
+        "title": "Visual Studio Code",
+        "companyName": "Microsoft",
+        "id": 24,
+        "description": "Visual Studio Code is a lightweight, fast code editor with rich extensions and debugging tools. It supports multiple languages and workflows, making it ideal for developers building modern applications.",
+        "size": 115,
+        "reviews": 18200,
+        "ratingAvg": 4.9,
+        "downloads": 11000000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 200
+            },
+            {
+                "name": "2 star",
+                "count": 300
+            },
+            {
+                "name": "3 star",
+                "count": 600
+            },
+            {
+                "name": "4 star",
+                "count": 2400
+            },
+            {
+                "name": "5 star",
+                "count": 14700
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/canva.com/logo.png",
+        "title": "Canva - Graphic Design Made Easy",
+        "companyName": "Canva Pty Ltd",
+        "id": 25,
+        "description": "Canva lets anyone create stunning graphics, presentations, and social media content with drag-and-drop simplicity. With thousands of templates, fonts, and stock images, Canva empowers teams and individuals to produce professional designs in minutes.",
+        "size": 120,
+        "reviews": 10400,
+        "ratingAvg": 4.8,
+        "downloads": 9800000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 150
+            },
+            {
+                "name": "2 star",
+                "count": 300
+            },
+            {
+                "name": "3 star",
+                "count": 1000
+            },
+            {
+                "name": "4 star",
+                "count": 3500
+            },
+            {
+                "name": "5 star",
+                "count": 5800
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/evernote.com/logo.png",
+        "title": "Evernote - Note Taking & Organization",
+        "companyName": "Evernote Corporation",
+        "id": 26,
+        "description": "Evernote helps individuals and teams capture ideas, manage notes, and stay organized across devices. Notebooks, tags, and powerful search make it easy to structure and access your thoughts anywhere.",
+        "size": 140,
+        "reviews": 8900,
+        "ratingAvg": 4.5,
+        "downloads": 6200000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 200
+            },
+            {
+                "name": "2 star",
+                "count": 400
+            },
+            {
+                "name": "3 star",
+                "count": 1100
+            },
+            {
+                "name": "4 star",
+                "count": 2900
+            },
+            {
+                "name": "5 star",
+                "count": 3300
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/toggl.com/logo.png",
+        "title": "Toggl Track - Time Tracking",
+        "companyName": "Toggl OÜ",
+        "id": 27,
+        "description": "Toggl Track simplifies time tracking for individuals and teams. Track hours spent on projects, generate reports, and optimize productivity. Its intuitive interface and analytics make managing time effortless.",
+        "size": 65,
+        "reviews": 6100,
+        "ratingAvg": 4.6,
+        "downloads": 3700000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 100
+            },
+            {
+                "name": "2 star",
+                "count": 200
+            },
+            {
+                "name": "3 star",
+                "count": 700
+            },
+            {
+                "name": "4 star",
+                "count": 1800
+            },
+            {
+                "name": "5 star",
+                "count": 2300
+            }
+        ]
+    },
+    {
+        "image": "https://cdn.brandfetch.io/gitkraken.com/logo.png",
+        "title": "GitKraken - Git GUI Client",
+        "companyName": "Axosoft Inc.",
+        "id": 28,
+        "description": "GitKraken provides a visual interface to manage Git repositories with ease. From cloning and branching to conflict resolution, GitKraken streamlines development workflows for developers of all levels.",
+        "size": 85,
+        "reviews": 3800,
+        "ratingAvg": 4.3,
+        "downloads": 2900000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 100
+            },
+            {
+                "name": "2 star",
+                "count": 250
+            },
+            {
+                "name": "3 star",
+                "count": 600
+            },
+            {
+                "name": "4 star",
+                "count": 1200
+            },
+            {
+                "name": "5 star",
+                "count": 1650
+            }
+        ]
+    }
+]
