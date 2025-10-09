@@ -5,7 +5,6 @@ import SingleApp from '../../Components/SingleApp/SingleApp';
 const Home = () => {
     const data = useLoaderData()
     const homeData = data.slice(0, 8)
-    console.log(homeData)
     return (
         <div>
             <h1 className='text-center text-3xl font-bold mt-6'>Trending Apps</h1>

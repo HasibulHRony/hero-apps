@@ -5,6 +5,7 @@ import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 import Home from "../Pages/Home/Home";
 import Apps from "../Pages/Apps/Apps";
 import Installation from "../Pages/Installation/Installation";
+import AppDetails from "../Pages/AppDetails/AppDetails";
 
 const appsDataLoader = async () => {
     const response = await fetch("/appInfo.json")
@@ -34,6 +35,10 @@ export const router = createBrowserRouter([
             {
                 path: "/apps",
                 element: <Apps></Apps>
+            },
+            {
+                path: "/app-details/:id",
+                element: <AppDetails></AppDetails>
             },
             {
                 path: "/installation",
