@@ -1,9 +1,10 @@
 import React from 'react';
+import { BounceLoader } from 'react-spinners';
 
 const Loading = () => {
     return (
-        <div className='m-[calc(30vh+70px)] text-center'>
-            <h1>Loading....</h1>
+        <div className='m-[calc(10vh+70px)] text-center mx-auto'>
+            <BounceLoader />
         </div>
     );
 };

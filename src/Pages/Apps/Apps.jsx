@@ -44,7 +44,7 @@ const Apps = () => {
             <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 my-12'>
                 {
                     searchedApps.length === 0 ?
-                        <h1>No data AvailAble</h1> :
+                        <h1 className='text-center text-3xl font-semibold'>No Apps Founded</h1> :
                         searchedApps.map((app) => <SingleAppOfApps key={app.id} app={app}></SingleAppOfApps>)
                 }
             </div>

@@ -4,6 +4,7 @@ import { Link, useParams } from 'react-router';
 
 import ErrorPage from '../ErrorPage/ErrorPage';
 import Loading from '../Loading/Loading';
+import { toast, ToastContainer } from 'react-toastify';
 
 const AppDetails = () => {
     const { id } = useParams();
@@ -20,13 +21,13 @@ const AppDetails = () => {
         const installedApps = getInstalledOnAndLs(specificData)
         const isDuplicate = installedApps.some((a) => parseInt(a.id) === parseInt(specificData.id))
         if (isDuplicate) {
-            alert('this app is already installed')
+            toast.warning('this app is already installed')
             return
         }
         const updatedApps = [...installedApps, specificData];
         setAtStorage([updatedApps])
         localStorage.setItem(`${specificData.title}`, JSON.stringify(updatedApps));
-        return alert("app installed successfully")
+        return toast.success("installed successfully!");
     }
 
     const url = "/appInfo.json"
@@ -35,7 +36,7 @@ const AppDetails = () => {
     if (loading) return <Loading></Loading>
 
     const matchedData = data.find((d) => d.id === parseInt(id))
-    const { image, companyName, description, downloads, ratingAvg, ratings, reviews, size, title } = matchedData
+    const { image, companyName, description, downloads, ratingAvg, reviews, size, title } = matchedData
 
     return (
         <div>
@@ -67,6 +68,7 @@ const AppDetails = () => {
                 <button className="btn bg-linear-to-r from-[#632EE3] to-[#9F62F2] text-xl text-white flex justify-right items-center gap-4"><Link to={"/apps"}>Go Back</Link></button>
                 <button onClick={() => updateInstalledOnLs(matchedData)} className="btn bg-linear-to-r from-[#632EE3] to-[#9F62F2] text-xl text-white flex justify-right items-center gap-4">{isInstall ? "Installed" : "Install It"}</button>
             </div>
+            <ToastContainer></ToastContainer>
         </div>
     );
 };
